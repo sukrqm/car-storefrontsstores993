@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T03:53:49+00:00",
+  "title": "Design System: BRZ Parts Storefront",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Cool Ink",
+        "canonical": "oklch(0.2 0.012 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 255)",
+          "oklch(0.26 0.006 255)",
+          "oklch(0.37 0.008 255)",
+          "oklch(0.48 0.011 255)",
+          "oklch(0.6 0.011 255)",
+          "oklch(0.72 0.009 255)",
+          "oklch(0.84 0.006 255)",
+          "oklch(0.95 0.004 255)"
+        ]
+      },
+      "ink-hover": {
+        "role": "primary",
+        "displayName": "Ink Lifted",
+        "canonical": "oklch(0.32 0.014 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.005 255)",
+          "oklch(0.26 0.007 255)",
+          "oklch(0.37 0.01 255)",
+          "oklch(0.48 0.012 255)",
+          "oklch(0.6 0.013 255)",
+          "oklch(0.72 0.01 255)",
+          "oklch(0.84 0.007 255)",
+          "oklch(0.95 0.005 255)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "oklch(0.4 0.012 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 255)",
+          "oklch(0.26 0.006 255)",
+          "oklch(0.37 0.008 255)",
+          "oklch(0.48 0.011 255)",
+          "oklch(0.6 0.011 255)",
+          "oklch(0.72 0.009 255)",
+          "oklch(0.84 0.006 255)",
+          "oklch(0.95 0.004 255)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "oklch(0.5 0.01 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.003 255)",
+          "oklch(0.26 0.005 255)",
+          "oklch(0.37 0.007 255)",
+          "oklch(0.48 0.009 255)",
+          "oklch(0.6 0.009 255)",
+          "oklch(0.72 0.007 255)",
+          "oklch(0.84 0.005 255)",
+          "oklch(0.95 0.003 255)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Firm Hairline",
+        "canonical": "oklch(0.78 0.008 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.003 255)",
+          "oklch(0.26 0.004 255)",
+          "oklch(0.37 0.006 255)",
+          "oklch(0.48 0.007 255)",
+          "oklch(0.6 0.007 255)",
+          "oklch(0.72 0.006 255)",
+          "oklch(0.84 0.004 255)",
+          "oklch(0.95 0.003 255)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(0.9 0.005 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.002 255)",
+          "oklch(0.26 0.003 255)",
+          "oklch(0.37 0.003 255)",
+          "oklch(0.48 0.004 255)",
+          "oklch(0.6 0.005 255)",
+          "oklch(0.72 0.004 255)",
+          "oklch(0.84 0.003 255)",
+          "oklch(0.95 0.002 255)"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Shelf Grey",
+        "canonical": "oklch(0.97 0.003 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.001 255)",
+          "oklch(0.26 0.002 255)",
+          "oklch(0.37 0.002 255)",
+          "oklch(0.48 0.003 255)",
+          "oklch(0.6 0.003 255)",
+          "oklch(0.72 0.002 255)",
+          "oklch(0.84 0.002 255)",
+          "oklch(0.95 0.001 255)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0 0)",
+          "oklch(0.26 0 0)",
+          "oklch(0.37 0 0)",
+          "oklch(0.48 0 0)",
+          "oklch(0.6 0 0)",
+          "oklch(0.72 0 0)",
+          "oklch(0.84 0 0)",
+          "oklch(0.95 0 0)"
+        ]
+      },
+      "fit": {
+        "role": "semantic",
+        "displayName": "Fit Green",
+        "canonical": "oklch(0.46 0.12 152)",
+        "tonalRamp": [
+          "oklch(0.15 0.04 152)",
+          "oklch(0.26 0.062 152)",
+          "oklch(0.37 0.084 152)",
+          "oklch(0.48 0.106 152)",
+          "oklch(0.6 0.11 152)",
+          "oklch(0.72 0.086 152)",
+          "oklch(0.84 0.062 152)",
+          "oklch(0.95 0.04 152)"
+        ]
+      },
+      "sale": {
+        "role": "semantic",
+        "displayName": "Sale Red",
+        "canonical": "oklch(0.5 0.19 27)",
+        "tonalRamp": [
+          "oklch(0.15 0.063 27)",
+          "oklch(0.26 0.098 27)",
+          "oklch(0.37 0.133 27)",
+          "oklch(0.48 0.168 27)",
+          "oklch(0.6 0.174 27)",
+          "oklch(0.72 0.136 27)",
+          "oklch(0.84 0.098 27)",
+          "oklch(0.95 0.063 27)"
+        ]
+      },
+      "stock-bg": {
+        "role": "semantic",
+        "displayName": "Stock Amber (ground)",
+        "canonical": "oklch(0.95 0.05 85)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 85)",
+          "oklch(0.26 0.026 85)",
+          "oklch(0.37 0.035 85)",
+          "oklch(0.48 0.044 85)",
+          "oklch(0.6 0.046 85)",
+          "oklch(0.72 0.036 85)",
+          "oklch(0.84 0.026 85)",
+          "oklch(0.95 0.017 85)"
+        ]
+      },
+      "stock-ink": {
+        "role": "semantic",
+        "displayName": "Stock Amber (text)",
+        "canonical": "oklch(0.4 0.08 65)",
+        "tonalRamp": [
+          "oklch(0.15 0.027 65)",
+          "oklch(0.26 0.041 65)",
+          "oklch(0.37 0.056 65)",
+          "oklch(0.48 0.071 65)",
+          "oklch(0.6 0.073 65)",
+          "oklch(0.72 0.057 65)",
+          "oklch(0.84 0.041 65)",
+          "oklch(0.95 0.027 65)"
+        ]
+      },
+      "note-bg": {
+        "role": "semantic",
+        "displayName": "Note Cream",
+        "canonical": "oklch(0.97 0.03 90)",
+        "tonalRamp": [
+          "oklch(0.15 0.01 90)",
+          "oklch(0.26 0.015 90)",
+          "oklch(0.37 0.021 90)",
+          "oklch(0.48 0.026 90)",
+          "oklch(0.6 0.028 90)",
+          "oklch(0.72 0.022 90)",
+          "oklch(0.84 0.016 90)",
+          "oklch(0.95 0.01 90)"
+        ]
+      },
+      "note-rule": {
+        "role": "semantic",
+        "displayName": "Note Cream (rule)",
+        "canonical": "oklch(0.86 0.07 88)",
+        "tonalRamp": [
+          "oklch(0.15 0.023 88)",
+          "oklch(0.26 0.036 88)",
+          "oklch(0.37 0.049 88)",
+          "oklch(0.48 0.062 88)",
+          "oklch(0.6 0.064 88)",
+          "oklch(0.72 0.05 88)",
+          "oklch(0.84 0.036 88)",
+          "oklch(0.95 0.023 88)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Collection title, once per page; semi-expanded, balanced wrapping."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Empty and error state headings; drawer title at 1.125rem."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Store name in the header."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Product names on tiles, two-line clamp."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and empty-state copy; max 65ch."
+      },
+      "ui": {
+        "displayName": "UI",
+        "purpose": "Buttons and controls; legends and generation names at 650."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "Tile prices, tabular numerals."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Fit line, years, filter counts, no-photo text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sold-out and count badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer",
+        "value": "12px 0 40px oklch(0.2 0.012 255 / 0.18)",
+        "purpose": "Open filter drawer on narrow screens; the only shadow in the system."
+      },
+      {
+        "name": "drawer-backdrop",
+        "value": "oklch(0.2 0.012 255 / 0.4)",
+        "purpose": "Backdrop behind the modal filter drawer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing for all transitions."
+      },
+      {
+        "name": "state-colour",
+        "value": "150ms",
+        "purpose": "Background, colour and border changes on buttons, generation options, category links, tile media."
+      },
+      {
+        "name": "grid-loading",
+        "value": "200ms opacity to 0.45",
+        "purpose": "Results grid dims and stops pointer input while updating."
+      },
+      {
+        "name": "drawer-in",
+        "value": "260ms, translateX(-24px) and opacity 0.6 to rest",
+        "purpose": "Filter drawer opening."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Drawer animation and all transitions switch off."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "grid-3",
+        "value": "40em"
+      },
+      {
+        "name": "header-desktop",
+        "value": "48em"
+      },
+      {
+        "name": "rail",
+        "value": "64em"
+      },
+      {
+        "name": "grid-4",
+        "value": "90em"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid ink, square; the one committing action in a context (Show N parts, empty-state recovery).",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Show 11 parts</button>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.75rem;padding:0 1.125rem;border:1px solid var(--ink);border-radius:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans);font-size:0.9375rem;font-weight:600;cursor:pointer;transition:background-color 150ms var(--ease-out),color 150ms var(--ease-out);} .ds-btn:hover{background:var(--surface-2);} .ds-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-btn-primary{background:var(--ink);color:var(--surface);} .ds-btn-primary:hover{background:var(--ink-hover);}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "White with an ink outline; pagination, Filters trigger, secondary recovery.",
+      "html": "<button class=\"ds-btn\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 6h9M15 6h2M3 14h3M9 14h8\"/><circle cx=\"13.5\" cy=\"6\" r=\"1.75\"/><circle cx=\"7.5\" cy=\"14\" r=\"1.75\"/></svg>Filters<span class=\"ds-count\">2</span></button>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.75rem;padding:0 1.125rem;border:1px solid var(--ink);border-radius:0;background:var(--surface);color:var(--ink);font-family:var(--font-sans);font-size:0.9375rem;font-weight:600;cursor:pointer;transition:background-color 150ms var(--ease-out),color 150ms var(--ease-out);} .ds-btn:hover{background:var(--surface-2);} .ds-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-count{display:inline-grid;place-items:center;min-width:1.375rem;height:1.375rem;padding-inline:0.25rem;background:var(--ink);color:var(--surface);font-size:0.75rem;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Generation Switch",
+      "kind": "custom",
+      "refersTo": "generation-option",
+      "description": "Signature segmented control: pick your car's generation; the selected option inverts to ink.",
+      "html": "<div class=\"ds-gen\"><p class=\"ds-gen-label\">Your BRZ</p><ul class=\"ds-gen-opts\"><li><a href=\"#\" class=\"ds-gen-opt\"><span class=\"ds-gen-name\">1st gen<span class=\"ds-gen-count\">10</span></span><span class=\"ds-gen-years\">2013–2020</span></a></li><li><a href=\"#\" class=\"ds-gen-opt\" aria-current=\"true\"><span class=\"ds-gen-name\">2nd gen<span class=\"ds-gen-count\">11</span></span><span class=\"ds-gen-years\">2022+</span></a></li><li><a href=\"#\" class=\"ds-gen-opt\"><span class=\"ds-gen-name\">All<span class=\"ds-gen-count\">19</span></span><span class=\"ds-gen-years\">All years</span></a></li></ul></div>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-gen{font-family:var(--font-sans);color:var(--ink);} .ds-gen-label{margin:0 0 0.375rem;font-size:0.875rem;font-weight:600;color:var(--ink-2);} .ds-gen-opts{display:flex;margin:0;padding:0;list-style:none;border:1px solid var(--ink);} .ds-gen-opts li{display:flex;margin:0;} .ds-gen-opts li+li{border-left:1px solid var(--ink);} .ds-gen-opt{flex:1;display:flex;flex-direction:column;gap:0.125rem;min-width:8.5rem;padding:0.5rem 0.875rem;color:var(--ink);text-decoration:none;transition:background-color 150ms var(--ease-out),color 150ms var(--ease-out);} .ds-gen-opt:hover{background:var(--surface-2);} .ds-gen-opt:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-gen-name{display:flex;align-items:baseline;justify-content:space-between;gap:0.75rem;font-size:0.9375rem;font-weight:650;} .ds-gen-count{font-size:0.75rem;font-weight:500;font-variant-numeric:tabular-nums;opacity:0.75;} .ds-gen-years{font-size:0.8125rem;color:var(--ink-2);font-variant-numeric:tabular-nums;} .ds-gen-opt[aria-current='true']{background:var(--ink);color:var(--surface);} .ds-gen-opt[aria-current='true'] .ds-gen-years{color:oklch(0.86 0.008 255);}"
+    },
+    {
+      "name": "Product Tile",
+      "kind": "card",
+      "refersTo": "tile-media",
+      "description": "Square photo on white with a hairline, two-line name, tabular price, and the fit line.",
+      "html": "<a href=\"#\" class=\"ds-tile\"><div class=\"ds-tile-media\"><div class=\"ds-tile-nophoto\">Photo coming soon</div><span class=\"ds-tile-badge\">Sold out</span></div><h3 class=\"ds-tile-title\">Rear Duckbill Spoiler, Matte Black</h3></a><p class=\"ds-tile-price\"><span class=\"ds-sale\">$189.00</span> <s class=\"ds-was\">$219.00</s></p><p class=\"ds-fit\"><svg class=\"ds-fit-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4.5 10.5l3.5 3.5 7.5-8\"/></svg>Fits your 2nd gen</p>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} :host{font-family:var(--font-sans);color:var(--ink);} .ds-tile{display:block;max-width:15rem;color:var(--ink);text-decoration:none;} .ds-tile-media{position:relative;aspect-ratio:1;border:1px solid var(--rule);background:var(--surface);overflow:hidden;transition:border-color 150ms var(--ease-out);} .ds-tile:hover .ds-tile-media{border-color:var(--rule-strong);} .ds-tile:hover .ds-tile-title{text-decoration:underline;} .ds-tile:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-tile-nophoto{display:grid;place-content:center;height:100%;background:var(--surface-2);color:var(--ink-3);font-size:0.8125rem;} .ds-tile-badge{position:absolute;top:0.5rem;left:0.5rem;padding:0.1875rem 0.5rem;background:var(--stock-bg);color:var(--stock-ink);font-size:0.75rem;font-weight:650;} .ds-tile-title{margin:0.75rem 0 0.25rem;font-size:0.9375rem;font-weight:500;line-height:1.35;} .ds-tile-price{margin:0;font-size:0.9375rem;font-weight:650;font-variant-numeric:tabular-nums;} .ds-sale{color:var(--sale);} .ds-was{margin-left:0.25rem;color:var(--ink-3);font-weight:400;} .ds-fit{display:flex;align-items:center;gap:0.25rem;margin:0.375rem 0 0;font-size:0.8125rem;color:var(--fit);font-weight:600;} .ds-fit-icon{width:1rem;height:1rem;flex:none;}"
+    },
+    {
+      "name": "Category Row",
+      "kind": "nav",
+      "refersTo": "category-link",
+      "description": "Category navigation: square chips on mobile (shown), underline tabs on desktop; current page inverts to ink.",
+      "html": "<nav class=\"ds-cats\"><a href=\"#\" class=\"ds-cat\" aria-current=\"page\">All parts</a><a href=\"#\" class=\"ds-cat\">Aero</a><a href=\"#\" class=\"ds-cat\">Exhaust</a><a href=\"#\" class=\"ds-cat\">Lighting</a></nav>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-cats{display:flex;gap:0.25rem;padding:0.625rem 0;font-family:var(--font-sans);} .ds-cat{display:inline-flex;align-items:center;min-height:2.25rem;padding:0 0.875rem;border:1px solid var(--rule);color:var(--ink);font-size:0.875rem;font-weight:550;white-space:nowrap;text-decoration:none;transition:border-color 150ms var(--ease-out),background-color 150ms var(--ease-out);} .ds-cat:hover{border-color:var(--ink);} .ds-cat:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-cat[aria-current='page']{background:var(--ink);border-color:var(--ink);color:var(--surface);}"
+    },
+    {
+      "name": "Sort Select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "The only rounded control: native select, 4px radius, hairline border that firms to ink on hover.",
+      "html": "<span class=\"ds-select\"><select aria-label=\"Sort\"><option>Sort: Featured</option><option>Price: low to high</option></select><svg class=\"ds-chev\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 8l4 4 4-4\"/></svg></span>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-select{position:relative;display:inline-flex;font-family:var(--font-sans);} .ds-chev{position:absolute;right:0.625rem;top:50%;translate:0 -50%;pointer-events:none;color:var(--ink);} .ds-select select{appearance:none;min-height:2.75rem;padding:0 2.25rem 0 0.75rem;border:1px solid var(--rule-strong);border-radius:var(--radius-input);background:var(--surface);color:var(--ink);font:inherit;font-size:0.9375rem;cursor:pointer;} .ds-select select:hover{border-color:var(--ink);} .ds-select select:focus-visible{outline:2px solid var(--ink);outline-offset:2px;}"
+    },
+    {
+      "name": "Filter Checkbox Row",
+      "kind": "input",
+      "description": "Full-width 44px filter row: native checkbox tinted ink, label, tabular count; checked label goes bold.",
+      "html": "<fieldset class=\"ds-group\"><legend>Category</legend><label class=\"ds-check\"><input type=\"checkbox\" checked><span class=\"ds-check-label\">Aero</span><span class=\"ds-check-count\">2</span></label><label class=\"ds-check\"><input type=\"checkbox\"><span class=\"ds-check-label\">Exhaust</span><span class=\"ds-check-count\">1</span></label></fieldset>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-group{margin:0;padding:0 0 1.25rem;border:0;border-bottom:1px solid var(--rule);font-family:var(--font-sans);color:var(--ink);accent-color:var(--ink);min-width:14rem;} .ds-group legend{margin-bottom:0.5rem;padding:0;font-size:0.9375rem;font-weight:650;} .ds-check{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:0.625rem;min-height:2.75rem;font-size:0.9375rem;cursor:pointer;} .ds-check input{width:1.125rem;height:1.125rem;margin:0;} .ds-check input:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-check-count{font-size:0.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums;} .ds-check:has(input:checked) .ds-check-label{font-weight:600;}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "icon-button",
+      "description": "Wordmark left, links and authored icon buttons right, closed by a hairline; square ink cart badge.",
+      "html": "<header class=\"ds-header\"><strong class=\"ds-wordmark\">BRZ Parts</strong><nav class=\"ds-ctas\"><a href=\"#\">Sign in</a><button class=\"ds-icon\" aria-label=\"Search\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"8.75\" cy=\"8.75\" r=\"5.25\"/><path d=\"M12.75 12.75L17 17\"/></svg></button><a href=\"#\" class=\"ds-icon ds-cart\" aria-label=\"Cart, 2 items\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6.75h12l-.9 10.25H4.9L4 6.75z\"/><path d=\"M7.25 6.75V5.5a2.75 2.75 0 015.5 0v1.25\"/></svg><span class=\"ds-cart-count\">2</span></a></nav></header>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-header{display:flex;align-items:center;justify-content:space-between;height:64px;padding-inline:1.5rem;border-bottom:1px solid var(--rule);font-family:var(--font-sans);font-size:0.9375rem;color:var(--ink);background:var(--surface);} .ds-wordmark{font-stretch:112%;font-weight:750;letter-spacing:-0.01em;font-size:1.0625rem;} .ds-ctas{display:flex;align-items:center;gap:0.25rem;line-height:1;} .ds-ctas>a:not(.ds-icon){display:inline-flex;align-items:center;min-height:2.75rem;padding-inline:0.5rem;color:var(--ink);text-decoration:none;text-underline-offset:0.2em;} .ds-ctas>a:not(.ds-icon):hover{text-decoration:underline;} .ds-icon{position:relative;display:inline-grid;place-items:center;width:2.75rem;height:2.75rem;border:0;background:none;color:var(--ink);cursor:pointer;} .ds-icon:hover{background:var(--surface-2);} .ds-icon:focus-visible,.ds-ctas a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;} .ds-cart-count{position:absolute;top:0.375rem;right:0.25rem;display:grid;place-items:center;min-width:1.125rem;height:1.125rem;padding-inline:0.1875rem;background:var(--ink);color:var(--surface);font-size:0.6875rem;font-weight:650;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Demo Notice",
+      "kind": "custom",
+      "refersTo": "demo-notice",
+      "description": "Demo mode only: cream notice marking synthetic catalog content; never in production.",
+      "html": "<p class=\"ds-note\" role=\"note\"><strong>Demo catalog.</strong> Sample products and images for layout testing. Not for sale.</p>",
+      "css": ":host{--ink:oklch(0.2 0.012 255);--ink-2:oklch(0.4 0.012 255);--ink-3:oklch(0.5 0.01 255);--rule:oklch(0.9 0.005 255);--rule-strong:oklch(0.78 0.008 255);--surface:oklch(1 0 0);--surface-2:oklch(0.97 0.003 255);--ink-hover:oklch(0.32 0.014 255);--fit:oklch(0.46 0.12 152);--sale:oklch(0.5 0.19 27);--stock-bg:oklch(0.95 0.05 85);--stock-ink:oklch(0.4 0.08 65);--note-bg:oklch(0.97 0.03 90);--note-rule:oklch(0.86 0.07 88);--radius-input:4px;--ease-out:cubic-bezier(0.16,1,0.3,1);--font-sans:'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;} .ds-note{margin:0;padding:0.625rem 0.875rem;border:1px solid var(--note-rule);background:var(--note-bg);color:var(--ink);font-family:var(--font-sans);font-size:0.875rem;line-height:1.45;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Parts Counter, Well Lit",
+    "overview": "This is the category standard for a model-specific parts store, executed at the finish of a good Shopify brand and played straight. A white ground, cool near-black ink, hairline neutral rules and product photos on white. Nothing is decorative: the page is a catalog a shopper operates, scanning photo, price and fit across a dense grid and narrowing with filters and a generation switch. Density is retail-normal, not airy: a 2-column grid on phones, 3 to 4 columns on wide screens, with a filter rail beside it.\n\nColour does jobs and nothing else. Ink carries primary actions, selected states and counts. Green means \"fits your car\", red means a sale price, amber means sold out, and a pale yellow note marks demo content. Everything else is a grey step of the same cool ink. The system deliberately refuses the category's dark carbon-fibre, red-italic \"tuner\" look.\n\nType is one family, Archivo (self-hosted variable). Headings and the wordmark use its semi-expanded width; UI and body use the normal width. Numbers that get compared, prices and counts, are always tabular.",
+    "keyCharacteristics": [
+      "White ground, cool near-black ink, 1px neutral hairlines as the only structure.",
+      "Square corners everywhere except the 4px select input.",
+      "Flat: the open filter drawer is the only surface with a shadow.",
+      "Colour is semantic only: fit, sale, stock, demo.",
+      "Archivo variable, semi-expanded (112% width) for headings, tabular numerals for prices and counts.",
+      "44px (2.75rem) minimum touch target on every narrow-screen control."
+    ],
+    "rules": [
+      {
+        "name": "The Colour Does Jobs Rule",
+        "body": "Every non-neutral colour means exactly one thing: green is fit, red is sale, amber is out of stock, cream is demo. If a new colour can't name its job in one word, it doesn't ship.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Is The Accent Rule",
+        "body": "Selection and primary action are shown with solid ink, not a brand hue. A selected generation, a selected category chip and the primary button all invert to ink ground with white text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Prices, result counts, filter counts, generation counts, years and badge counts all set `font-variant-numeric: tabular-nums`. Numbers a shopper compares must align.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Widths Rule",
+        "body": "Semi-expanded width (112%) is for headings and the wordmark only. UI, prices and body stay at normal width.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hit Target Rule",
+        "body": "Every control on narrow screens is at least 2.75rem tall: buttons, icon buttons, the select, header links and filter checkbox rows. Only on 64em+ do filter rows tighten to 2.25rem.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Shadow Rule",
+        "body": "Only a modal surface casts a shadow. Tiles, chips, buttons, notices and the header stay flat; hover is shown with a fill or a firmer hairline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** show selection and primary action with solid Cool Ink and white text; no other accent marks \"selected\".",
+      "**Do** keep every coloured element tied to one job: Fit Green for a confirmed fit, Sale Red for a sale price, Stock Amber for sold out, Note Cream for demo content.",
+      "**Do** set prices and every count in tabular numerals.",
+      "**Do** keep corners square; round only the native select (4px).",
+      "**Do** draw structure with 1px hairlines and show hover with a Shelf Grey fill or a firmer hairline.",
+      "**Do** keep narrow-screen controls at least 2.75rem tall.",
+      "**Do** keep tile media square on white with images contained, and state fit on every tile.",
+      "**Do** honour `prefers-reduced-motion`: the drawer animation and all colour/opacity transitions switch off."
+    ],
+    "donts": [
+      "**Don't** use the dark carbon-fibre, red-italic \"tuner\" look the category defaults to.",
+      "**Don't** add shadows to tiles, buttons, chips or the header; the open drawer is the only shadowed surface.",
+      "**Don't** use Sale Red, Fit Green or Stock Amber decoratively or as large fills.",
+      "**Don't** use the semi-expanded width for UI text, prices or body copy.",
+      "**Don't** crop product photos to fill the square.",
+      "**Don't** show the demo notice or \"Sample\" chips outside demo mode."
+    ]
+  }
+}
