@@ -88,3 +88,21 @@ export function ChevronDownIcon(props: IconProps) {
     </Svg>
   );
 }
+
+export function SearchIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <circle cx="8.75" cy="8.75" r="5.25" />
+      <path d="M12.75 12.75L17 17" />
+    </Svg>
+  );
+}
+
+export function BagIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M4 6.75h12l-.9 10.25H4.9L4 6.75z" />
+      <path d="M7.25 6.75V5.5a2.75 2.75 0 015.5 0v1.25" />
+    </Svg>
+  );
+}

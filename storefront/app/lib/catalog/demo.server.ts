@@ -4,7 +4,9 @@ import type {CatalogProduct, Generation} from './types';
  * Synthetic products for layout work while the Shopify store is empty.
  * Enabled only when DEMO_CATALOG === "true"; every page that shows them
  * carries a visible demo notice. Names, prices and fit are invented and
- * must never be presented as real stock.
+ * must never be presented as real stock. A product only gets a drawing
+ * when the drawing depicts that kind of part; otherwise it shows the
+ * no-photo state.
  */
 
 type Seed = [
@@ -23,16 +25,16 @@ const SEEDS: Seed[] = [
   ['Rear Duckbill Spoiler, Matte Black', 'Aero', 189, null, true, ['ZD8'], 'spoiler'],
   ['Rear Duckbill Spoiler, Matte Black', 'Aero', 179, 219, true, ['ZC6'], 'spoiler'],
   ['Front Lip Splitter, 3-Piece', 'Aero', 149, null, true, ['ZD8'], 'splitter'],
-  ['Side Skirt Extensions (Pair)', 'Aero', 129, null, false, ['ZC6'], 'splitter'],
+  ['Side Skirt Extensions (Pair)', 'Aero', 129, null, false, ['ZC6'], null],
   ['Sequential LED Tail Lights (Pair)', 'Lighting', 329, 389, true, ['ZC6'], 'taillight'],
   ['Smoked LED Tail Lights (Pair)', 'Lighting', 349, null, true, ['ZD8'], 'taillight'],
-  ['LED Side Marker Set, Smoked', 'Lighting', 39, null, true, BOTH, 'taillight'],
+  ['LED Side Marker Set, Smoked', 'Lighting', 39, null, true, BOTH, null],
   ['Weighted Shift Knob, 480 g', 'Interior', 59, null, true, BOTH, 'shiftknob'],
-  ['Alcantara Shift Boot', 'Interior', 45, null, true, ['ZD8'], 'shiftknob'],
+  ['Alcantara Shift Boot', 'Interior', 45, null, true, ['ZD8'], null],
   ['Phone Mount for Center Vent', 'Interior', 34, null, true, ['ZD8'], null],
   ['All-Weather Floor Mats, 4-Piece', 'Interior', 89, null, false, ['ZC6'], null],
   ['Cat-Back Exhaust, Dual 4" Polished Tips', 'Exhaust', 899, null, true, ['ZD8'], 'exhaust'],
-  ['Exhaust Tip Covers, Burnt Titanium Finish', 'Exhaust', 79, 99, true, ['ZC6'], 'exhaust'],
+  ['Exhaust Tip Covers, Burnt Titanium Finish', 'Exhaust', 79, 99, true, ['ZC6'], null],
   [
     'Adjustable Coilover Kit, 32-Way Damping, Front and Rear, with Camber Plates',
     'Suspension',
@@ -42,11 +44,11 @@ const SEEDS: Seed[] = [
     ['ZD8'],
     'coilover',
   ],
-  ['Lowering Springs, 1.2" Front / 1.0" Rear', 'Suspension', 279, null, true, ['ZC6'], 'coilover'],
-  ['Rear Sway Bar, 3-Way Adjustable', 'Suspension', 239, null, true, BOTH, 'coilover'],
-  ['Wheel Spacers, 15 mm Hub-Centric (Pair)', 'Wheels', 69, null, true, BOTH, 'wheel'],
-  ['Lug Nuts, Forged Steel, 20-Piece', 'Wheels', 49, null, true, [], 'wheel'],
-  ['Valve Stem Caps, Anodized (4)', 'Wheels', 12, null, true, [], 'wheel'],
+  ['Lowering Springs, 1.2" Front / 1.0" Rear', 'Suspension', 279, null, true, ['ZC6'], null],
+  ['Rear Sway Bar, 3-Way Adjustable', 'Suspension', 239, null, true, BOTH, null],
+  ['Wheel Spacers, 15 mm Hub-Centric (Pair)', 'Wheels', 69, null, true, BOTH, null],
+  ['Lug Nuts, Forged Steel, 20-Piece', 'Wheels', 49, null, true, [], null],
+  ['Valve Stem Caps, Anodized (4)', 'Wheels', 12, null, true, [], null],
 ];
 
 export const DEMO_PRODUCTS: CatalogProduct[] = SEEDS.map(

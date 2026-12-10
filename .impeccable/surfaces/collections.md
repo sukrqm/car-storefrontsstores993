@@ -5,6 +5,13 @@ primary_target: "collections"
 related_targets: []
 ---
 
+---
+version: 1
+slug: "collections"
+primary_target: "collections"
+related_targets: []
+---
+
 # Surface brief: BRZ store catalog (collections)
 
 Site: BRZ model-specific storefront only. Other storefronts decide their own surfaces.
@@ -25,7 +32,7 @@ Site: BRZ model-specific storefront only. Other storefronts decide their own sur
 ## Selected direction
 
 - Standing exit: the category standard, played straight and executed at full fidelity, without irony or smuggled quirk. User chose it over the rolled directions.
-- The roll ran degraded (no network to impeccable.style): seed:6b109e090d09fd3b, no challengers.
+- The roll ran degraded (no network to impeccable.style), with no challengers and no quality-bar boards. It printed the reference seed:6b109e090d09fd3b, but because the roll service was unreachable, `concept-seed --check-seed` cannot corroborate it on this machine (it answers SEED UNKNOWN). Treat the reference as unverified.
 - Craft bar (named by the user; not yet reviewed by the agent): mx5things, mikstoreph, strong Shopify brands (Allbirds, Gymshark). Match their finish, never their look.
 - Applies to the BRZ catalog only; not a network-wide brand commitment.
 
@@ -68,6 +75,6 @@ STORY: A BRZ owner from Google sees immediately that this store is only for thei
 
 FIRST VIEWPORT: Header (store name left, search centre, cart right) above a category row. Below that, the page title with a result count, and a two-option generation switch as the most prominent control. On desktop, a left filter rail (category, availability) beside a 3–4 column grid, with the sort select above the grid. On mobile, a 2-column grid with a sticky Filters + Sort bar opening a drawer.
 
-FORM: Standing exit (category canon), user choice over the rolled hand; seed:6b109e090d09fd3b.
+FORM: Standing exit (category canon), user choice over the rolled hand; seed:6b109e090d09fd3b (printed by a degraded roll; unverifiable, see Selected direction).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

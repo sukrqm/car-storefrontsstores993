@@ -7,7 +7,7 @@ import {
 } from '@shopify/hydrogen';
 import type {HeaderQuery, CartApiQueryFragment} from 'storefrontapi.generated';
 import {useAside} from '~/components/Aside';
-import {MenuIcon} from '~/components/catalog/icons';
+import {BagIcon, MenuIcon, SearchIcon} from '~/components/catalog/icons';
 
 interface HeaderProps {
   header: HeaderQuery;
@@ -132,8 +132,12 @@ function HeaderMenuMobileToggle() {
 function SearchToggle() {
   const {open} = useAside();
   return (
-    <button className="reset" onClick={() => open('search')}>
-      Search
+    <button
+      className="reset icon-button"
+      onClick={() => open('search')}
+      aria-label="Search"
+    >
+      <SearchIcon />
     </button>
   );
 }
@@ -145,6 +149,8 @@ function CartBadge({count}: {count: number}) {
   return (
     <a
       href="/cart"
+      className="icon-button cart-link"
+      aria-label={count === 1 ? 'Cart, 1 item' : `Cart, ${count} items`}
       onClick={(e) => {
         e.preventDefault();
         open('cart');
@@ -156,7 +162,12 @@ function CartBadge({count}: {count: number}) {
         } as CartViewPayload);
       }}
     >
-      Cart <span aria-label={`(items: ${count})`}>{count}</span>
+      <BagIcon />
+      {count > 0 && (
+        <span className="cart-count" aria-hidden="true">
+          {count}
+        </span>
+      )}
     </a>
   );
 }

@@ -10,3 +10,4 @@ node_modules
 .react-router
 .shopify
 *.local
+tsconfig.tsbuildinfo

@@ -87,6 +87,9 @@ export function ProductTile({
             </div>
           )}
           {!product.available && <span className="tile-badge">Sold out</span>}
+          {isSample && image && (
+            <span className="tile-sample-image">Sample image</span>
+          )}
         </div>
         <h3 className="tile-title">{product.title}</h3>
       </Link>

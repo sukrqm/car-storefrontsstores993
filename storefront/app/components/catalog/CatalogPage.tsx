@@ -48,6 +48,7 @@ export function CatalogPage({
 
   return (
     <div className="catalog">
+      <CategoryRow query={query} result={result} href={href} />
       {isDemo && (
         <p className="demo-notice" role="note">
           <strong>Demo catalog.</strong> Sample products and images for layout
@@ -101,7 +102,7 @@ export function CatalogPage({
               {plural(result.total, 'part', 'parts')}
             </p>
             <div className="sort">
-              <label className="sort-label" htmlFor="catalog-sort">
+              <label className="visually-hidden" htmlFor="catalog-sort">
                 Sort by
               </label>
               <SortSelect query={query} />
@@ -164,6 +165,53 @@ export function CatalogPage({
         </section>
       </div>
     </div>
+  );
+}
+
+/**
+ * Category shortcuts under the site header: one tap narrows to a single
+ * category. The rail/drawer keeps multi-select for combining categories.
+ */
+function CategoryRow({
+  query,
+  result,
+  href,
+}: {
+  query: CatalogQuery;
+  result: CatalogResult;
+  href: (q: Partial<CatalogQuery>) => string;
+}) {
+  if (result.categoryFacets.length === 0) return null;
+  const single = query.categories.length === 1 ? query.categories[0] : null;
+  const items = [
+    {
+      label: 'All parts',
+      to: href({categories: []}),
+      current: query.categories.length === 0,
+    },
+    ...result.categoryFacets.map((f) => ({
+      label: f.value,
+      to: href({categories: [f.value]}),
+      current: single === f.value,
+    })),
+  ];
+  return (
+    <nav className="category-row" aria-label="Categories">
+      <ul>
+        {items.map((item) => (
+          <li key={item.label}>
+            <Link
+              className="category-link"
+              to={item.to}
+              aria-current={item.current ? 'page' : undefined}
+              preventScrollReset
+            >
+              {item.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }
 
@@ -234,7 +282,7 @@ function SortSelect({query}: {query: CatalogQuery}) {
       >
         {SORTS.map((s) => (
           <option key={s} value={s}>
-            {SORT_LABELS[s]}
+            Sort: {SORT_LABELS[s]}
           </option>
         ))}
       </select>
