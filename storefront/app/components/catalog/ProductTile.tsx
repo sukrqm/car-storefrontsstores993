@@ -12,13 +12,22 @@ const formatters = new Map<string, Intl.NumberFormat>();
 export function formatMoney({amount, currencyCode}: CatalogMoney) {
   let f = formatters.get(currencyCode);
   if (!f) {
-    f = new Intl.NumberFormat('en-US', {style: 'currency', currency: currencyCode});
+    f = new Intl.NumberFormat('en-US', {
+      style: 'currency',
+      currency: currencyCode,
+    });
     formatters.set(currencyCode, f);
   }
   return f.format(Number.parseFloat(amount));
 }
 
-function FitLine({product, selected}: {product: CatalogProduct; selected: GenerationFilter}) {
+function FitLine({
+  product,
+  selected,
+}: {
+  product: CatalogProduct;
+  selected: GenerationFilter;
+}) {
   const gens = product.generations;
   if (gens.length === 0) {
     return <p className="tile-fit tile-fit--unknown">Fit not specified</p>;
@@ -42,15 +51,22 @@ export function ProductTile({
   product,
   selectedGeneration,
   eager,
+  isSample,
 }: {
   product: CatalogProduct;
   selectedGeneration: GenerationFilter;
   eager: boolean;
+  /** Demo product: its price and details are invented. */
+  isSample: boolean;
 }) {
   const {image, compareAtPrice} = product;
   return (
     <li className="tile">
-      <Link className="tile-link" to={`/products/${product.handle}`} prefetch="intent">
+      <Link
+        className="tile-link"
+        to={`/products/${product.handle}`}
+        prefetch="intent"
+      >
         <div className="tile-media">
           {image ? (
             <Image
@@ -89,6 +105,7 @@ export function ProductTile({
         ) : (
           formatMoney(product.price)
         )}
+        {isSample && <span className="tile-sample">Sample</span>}
       </p>
       <FitLine product={product} selected={selectedGeneration} />
     </li>

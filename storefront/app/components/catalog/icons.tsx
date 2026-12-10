@@ -48,10 +48,17 @@ export function CloseIcon(props: IconProps) {
   );
 }
 
-export function ArrowIcon({direction, ...props}: IconProps & {direction: 'left' | 'right'}) {
+export function ArrowIcon({
+  direction,
+  ...props
+}: IconProps & {direction: 'left' | 'right'}) {
   return (
     <Svg {...props}>
-      {direction === 'right' ? <path d="M8 4.5L13.5 10 8 15.5" /> : <path d="M12 4.5L6.5 10 12 15.5" />}
+      {direction === 'right' ? (
+        <path d="M8 4.5L13.5 10 8 15.5" />
+      ) : (
+        <path d="M12 4.5L6.5 10 12 15.5" />
+      )}
     </Svg>
   );
 }

@@ -126,6 +126,7 @@ export function CatalogPage({
                   product={p}
                   selectedGeneration={query.generation}
                   eager={i < 4}
+                  isSample={isDemo}
                 />
               ))}
             </ul>
