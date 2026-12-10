@@ -43,8 +43,15 @@ export async function loadCatalogPage({
   }
 
   const query = parseCatalogQuery(url.searchParams);
+  // A single selected category reads as a place (the category row marks it
+  // current), so the title follows it.
+  const single = query.categories.length === 1 ? query.categories[0] : null;
   return {
-    title: source.title,
+    title: single
+      ? handle === null
+        ? `BRZ ${single} parts`
+        : `${source.title}: ${single}`
+      : source.title,
     description: source.description,
     isDemo: source.kind === 'demo',
     collectionId: source.kind === 'shopify' ? source.collectionId : null,

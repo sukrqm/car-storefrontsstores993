@@ -652,10 +652,12 @@
   text-decoration: none;
 }
 
+/* Selected chip: ink outline and weight, no fill. Ink fill is reserved for
+   primary actions and the selected generation. */
 .category-link[aria-current='page'] {
-  background: var(--ink);
   border-color: var(--ink);
-  color: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--ink);
+  font-weight: 700;
 }
 
 @media (min-width: 64em) {
@@ -678,8 +680,8 @@
     border-bottom-color: var(--rule-strong);
   }
   .category-link[aria-current='page'] {
-    background: none;
-    color: var(--ink);
+    box-shadow: none;
+    font-weight: 550;
     border-bottom-color: var(--ink);
   }
 }
