@@ -1,0 +1,143 @@
+/*
+ * Theme: the category standard, played straight (see
+ * .impeccable/surfaces/collections.md). White ground, cool ink, colour only
+ * where it carries meaning: fit, sale, stock.
+ */
+
+:root {
+  --font-sans: 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ink: oklch(0.2 0.012 255);
+  --ink-2: oklch(0.4 0.012 255);
+  --ink-3: oklch(0.5 0.01 255);
+  --rule: oklch(0.9 0.005 255);
+  --rule-strong: oklch(0.78 0.008 255);
+  --surface: oklch(1 0 0);
+  --surface-2: oklch(0.97 0.003 255);
+  --ink-hover: oklch(0.32 0.014 255);
+
+  --fit: oklch(0.46 0.12 152);
+  --sale: oklch(0.5 0.19 27);
+  --stock-bg: oklch(0.95 0.05 85);
+  --stock-ink: oklch(0.4 0.08 65);
+  --note-bg: oklch(0.97 0.03 90);
+  --note-rule: oklch(0.86 0.07 88);
+
+  --radius-input: 4px;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: light;
+  accent-color: var(--ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--surface);
+  caret-color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: oklch(0.88 0.06 152);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--ink);
+  text-underline-offset: 0.2em;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Shell: header (restyled skeleton; structure unchanged) ---------- */
+
+.header {
+  border-bottom: 1px solid var(--rule);
+  padding-inline: var(--gutter);
+  font-size: 0.9375rem;
+}
+
+.header strong {
+  font-stretch: 112%;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  font-size: 1.0625rem;
+}
+
+.header-menu-item.active,
+.header-menu-item:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 48em) {
+  .header-menu-mobile-toggle.icon-button {
+    display: none;
+  }
+}
+
+/* ---------- Buttons ---------- */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+
+.button:hover {
+  background: var(--surface-2);
+  text-decoration: none;
+}
+
+.button--primary {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.button--primary:hover {
+  background: var(--ink-hover);
+}
+
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.icon-button:hover {
+  background: var(--surface-2);
+}
